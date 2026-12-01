@@ -1497,6 +1497,18 @@ const formatActionDetails = (log: any) => {
                   </v-btn>
                 </div>
 
+                <div class="flex items-center justify-between text-sm">
+                  <div><b>Next of Kin DOB:</b> {{ selectedApp.next_of_kin?.date_of_birth }}</div>
+                  <v-btn
+                    icon
+                    size="x-small"
+                    variant="text"
+                    @click="copyField(selectedApp.next_of_kin?.date_of_birth, 'Next of Kin DOB')"
+                  >
+                    <v-icon size="16">mdi-content-copy</v-icon>
+                  </v-btn>
+                </div>
+
                 <!-- Phone -->
                 <div class="flex items-center justify-between text-sm">
                   <div><b>Phone:</b> {{ selectedApp.next_of_kin?.phone_number }}</div>
