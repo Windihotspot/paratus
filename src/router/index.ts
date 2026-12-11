@@ -39,7 +39,7 @@ const router = createRouter({
       path: '/dashboard',
       name: 'dashboard',
       component: DashboardView,
-      meta: { roles: ['super_admin', 'admin',] }
+      meta: { roles: ['super_admin', 'admin'] }
     },
 
     // =====================
@@ -49,7 +49,7 @@ const router = createRouter({
       path: '/facilities',
       name: 'facilities',
       component: Facilities,
-      meta: { roles: ['admin','super_admin', 'staff'] }
+      meta: { roles: ['admin', 'super_admin', 'staff'] }
     },
     {
       path: '/loans',
@@ -61,13 +61,13 @@ const router = createRouter({
       path: '/customers',
       name: 'customers',
       component: Customers,
-      meta: { roles: ['admin','super_admin', 'staff'] }
+      meta: { roles: ['admin', 'super_admin', 'staff'] }
     },
     {
       path: '/profit-loss',
       name: 'profit-loss',
       component: ProfitLoss,
-      meta: { roles: ['admin','super_admin',] }
+      meta: { roles: ['admin', 'super_admin'] }
     },
     {
       path: '/repayments',
@@ -79,19 +79,19 @@ const router = createRouter({
       path: '/agents',
       name: 'agents',
       component: Agents,
-      meta: { roles: ['admin','super_admin', 'staff'] }
+      meta: { roles: ['admin', 'super_admin', 'staff'] }
     },
     {
       path: '/logs',
       name: 'logs',
       component: Logs,
-      meta: { roles: ['admin','super_admin',] }
+      meta: { roles: ['admin', 'super_admin'] }
     },
     {
       path: '/banks',
       name: 'banks',
       component: Banks,
-      meta: { roles: ['admin','super_admin',] }
+      meta: { roles: ['admin', 'super_admin'] }
     },
 
     // =====================
@@ -107,7 +107,7 @@ const router = createRouter({
       path: '/applications',
       name: 'applications',
       component: Applications,
-      meta: { roles: ['admin', 'super_admin','staff'] }
+      meta: { roles: ['admin', 'super_admin', 'staff'] }
     },
 
     // =====================
@@ -117,31 +117,31 @@ const router = createRouter({
       path: '/users',
       name: 'users',
       component: UsersPage,
-      meta: { roles: ['admin', 'super_admin',] }
+      meta: { roles: ['admin', 'super_admin'] }
     },
     {
       path: '/facilities-bank',
       name: 'facilities-bank',
       component: FacilitiesBank,
-      meta: { roles: ['admin', 'super_admin',] }
+      meta: { roles: ['admin', 'super_admin'] }
     },
     {
       path: '/facilities-loans',
       name: 'facilities-loans',
       component: FacilityLoans,
-      meta: { roles: ['admin', 'super_admin',] }
+      meta: { roles: ['admin', 'super_admin'] }
     },
     {
       path: '/expenses',
       name: 'expenses',
       component: ExpensesPage,
-      meta: { roles: ['admin','super_admin', 'staff'] }
+      meta: { roles: ['admin', 'super_admin', 'staff'] }
     },
     {
       path: '/403',
       name: 'forbidden',
       component: Forbidden,
-      meta: { roles: ['admin','super_admin', 'staff'] }
+      meta: { roles: ['admin', 'super_admin', 'staff'] }
     },
     {
       path: '/approvals',
@@ -156,7 +156,7 @@ const router = createRouter({
       name: 'CreditDebit',
       component: () => import('@/views/CreditDebit.vue'),
       meta: {
-        roles: ['admin', 'super_admin']
+        roles: ['admin', 'super_admin', 'staff']
       }
     },
     {
